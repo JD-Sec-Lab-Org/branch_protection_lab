@@ -3,7 +3,7 @@
 This repository contains a Maven multi-module project that demonstrates best practices for structuring Java applications with code coverage using JaCoCo.
 
 ## 📁 Project Structure
- f
+ fdsf
 ```
 maven-multi-module-project/
 ├── jacoco-multimodule-maven/
